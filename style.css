@@ -581,6 +581,10 @@ body {
   border-radius: 50%;
 }
 
+.social-media a{
+  text-decoration: none;
+}
+
 /* Footer */
 footer {
   background-color: #253347;
