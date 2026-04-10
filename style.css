@@ -15,7 +15,7 @@ html {
   position: sticky;
   top: 0;
   display: flex;
-  justify-content: space-between;
+  justify-content: space-around;
   align-items: center;
   background-color: white;
   box-shadow: 0 2px 8px #dcdcdc;
@@ -856,6 +856,7 @@ footer p {
     margin-top: 150px;
     text-align: left;
     width: 100%;
+    padding-left: 12px;
     padding: 0 16px;
   }
 
@@ -868,7 +869,7 @@ footer p {
   }
 
   .hero-left p {
-    font-size: 18px;
+    font-size: 16px;
   }
 
   .abt {
@@ -876,11 +877,15 @@ footer p {
     width: 100%;
   }
 
+  .abt h1{
+    font-size: 35px;
+  }
+
   .abt p {
     margin-top: 20px;
-    font-size: 18px;
-    text-align: left;
-    padding: 0 0 30px;
+    font-size: 16px;
+    text-align:justify ;
+    padding: 0 0 10px;
   }
 
   .tech h1 {
@@ -947,6 +952,7 @@ footer p {
     height: 500px;
     width: 350px;
     margin-bottom: 16px;
+    padding-bottom: 12px;
   }
 
   .archive-card .description p {
